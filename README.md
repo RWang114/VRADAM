@@ -1,6 +1,8 @@
 # VRADAM: Variance Reduced Adam & Online VRADAM
 
-Official implementation for **Divergence Results and Convergence of a Variance Reduced Version of Adam (VRADAM & Online VRADAM)**.
+Official implementation for **Divergence Results and Convergence of a Variance Reduced Version of ADAM**.
+
+**Paper:** [arXiv:2210.05607](https://arxiv.org/abs/2210.05607)
 
 ## Overview
 
